@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kafka-dataops-mcp"
+version = "0.1.0"
+description = "DataOps Kafka MCP server with consumer lag diagnosis and broker health monitoring"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    { name = "Junsu Lee", email = "aguantar@users.noreply.github.com" },
+]
+keywords = [
+    "mcp",
+    "kafka",
+    "dataops",
+    "consumer-lag",
+    "pipeline-monitoring",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Monitoring",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "confluent-kafka>=2.3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Aguantar/kafka-mcp-server"
+Repository = "https://github.com/Aguantar/kafka-mcp-server"
+Issues = "https://github.com/Aguantar/kafka-mcp-server/issues"
+
+[project.scripts]
+kafka-dataops-mcp = "kafka_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kafka_mcp"]
+
+[tool.hatch.metadata]
+license-files = []
