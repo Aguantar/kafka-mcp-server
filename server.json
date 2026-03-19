@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Aguantar/kafka-dataops-mcp",
+  "description": "DataOps Kafka MCP server with consumer lag diagnosis and broker monitoring",
+  "repository": {
+    "url": "https://github.com/Aguantar/kafka-mcp-server",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "kafka-dataops-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KAFKA_BOOTSTRAP_SERVERS",
+          "description": "Kafka bootstrap servers",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {"name": "kafka_consumer_lag", "description": "Consumer group lag with incident-pattern diagnosis"},
+    {"name": "kafka_topic_info", "description": "Topic details with ISR/replication health checks"},
+    {"name": "kafka_broker_status", "description": "Cluster health: brokers, controller, under-replicated partitions"},
+    {"name": "kafka_list_topics", "description": "Topic catalog with built-in descriptions"}
+  ]
+}
