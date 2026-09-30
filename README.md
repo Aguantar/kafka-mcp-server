@@ -15,7 +15,7 @@ A DataOps-focused Kafka MCP server with consumer lag diagnosis and broker health
 
 The diagnosis logic is not generic — it's based on actual operational experience:
 
-- **Flink crash detection**: "no active members" + growing lag = likely Flink Job failure (based on a 50-hour outage caused by MySQL DELETE → Debezium tombstone → Flink NPE)
+- **Flink crash detection**: "no active members" + growing lag = likely Flink Job failure (based on a 46-hour outage caused by MySQL DELETE → Debezium tombstone → Flink NPE)
 - **Checkpoint vs consumer group**: warns that Kafka consumer group reset alone is insufficient for Flink — checkpoints must be deleted first
 - **ClusterIdMismatch**: detects missing brokers and suggests Docker volume conflict as root cause
 - **ISR monitoring**: ISR < min.insync.replicas = write failures (critical)

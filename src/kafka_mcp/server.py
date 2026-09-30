@@ -10,7 +10,7 @@ mcp = FastMCP(
         "DataOps-focused Kafka MCP server with consumer lag diagnosis, "
         "broker health monitoring, and topic analysis. "
         "Diagnosis logic is based on actual CDC pipeline operational experience "
-        "including a 50-hour Flink crash incident and Kafka cluster recovery."
+        "including a 46-hour Flink crash incident and Kafka cluster recovery."
     ),
 )
 

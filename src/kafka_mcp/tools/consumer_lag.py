@@ -3,7 +3,7 @@
 Diagnosis logic is based on actual operational experience:
 - 2026-02-21: MySQL DELETE 50K → Debezium tombstone → Flink NPE → Job FAILED
   → consumer lag spiked across all partitions, "no active members" appeared
-  → 50 hours of undetected data loss until manual discovery
+  → 46 hours of undetected data loss until manual discovery
 - Flink checkpoint offset priority: consumer group reset alone is insufficient;
   checkpoint must be deleted first before offset reset takes effect
 """

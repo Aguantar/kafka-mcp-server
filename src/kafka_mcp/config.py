@@ -28,6 +28,6 @@ GROUP_DESCRIPTIONS = {
 }
 
 # Diagnostic thresholds based on actual operational experience
-# Source: 50-hour outage (2026-02-21 ~ 02-23) where lag spiked due to Flink crash
+# Source: 46-hour outage (2026-02-21 ~ 02-23) where lag spiked due to Flink crash
 LAG_WARNING_THRESHOLD = 1000    # per-partition lag
 LAG_CRITICAL_THRESHOLD = 10000  # per-partition lag — similar to the outage pattern
